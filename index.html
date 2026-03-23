@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Quiz App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="quiz-container">
+  <h1>🧠 Scripting Languages Quiz</h1>
+  <p class="desc">Test your basic knowledge of HTML, CSS, and JavaScript. Choose the correct answer and see your score at the end.</p>
+
+  <div class="progress">Question <span id="qNum"></span>/<span id="total"></span></div>
+  
+  <h2 id="question"></h2>
+  <div id="options"></div>
+  
+  <button onclick="nextQuestion()">Next</button>
+  <h3 id="score"></h3>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
